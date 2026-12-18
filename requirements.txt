@@ -1,0 +1,4 @@
+ultralytics
+mlx-vlm>=0.6
+opencv-python
+pandas

@@ -1,0 +1,5 @@
+file,recognizer,mean_correct,sd_correct,mean_false,mean_latency_s
+run04.mov,yolo,6.0,0.0,0.3,0.1481
+run04.mov,vlm,4.0,0.4714045207910317,2.0,3.6757
+run07.mov,yolo,5.9,0.31622776601683794,0.1,0.16
+run07.mov,vlm,4.9,0.31622776601683794,1.1,3.1108

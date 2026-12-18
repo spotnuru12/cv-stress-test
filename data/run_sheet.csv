@@ -1,0 +1,33 @@
+run,session,replicate,A,B,C,D,file,lighting,clutter,motion,recognizer
+1,1,1,-1,-1,1,1,run01.mov,lights on,targets only,slow pan,vlm
+2,1,1,1,-1,-1,-1,run02.mov,dim lamp,targets only,still,yolo
+3,1,1,-1,-1,1,-1,run03.mov,lights on,targets only,slow pan,yolo
+4,1,1,-1,-1,-1,-1,run04.mov,lights on,targets only,still,yolo
+5,1,1,-1,-1,-1,1,run05.mov,lights on,targets only,still,vlm
+6,1,1,1,-1,-1,1,run06.mov,dim lamp,targets only,still,vlm
+7,1,1,1,-1,1,-1,run07.mov,dim lamp,targets only,slow pan,yolo
+8,1,1,1,-1,1,1,run08.mov,dim lamp,targets only,slow pan,vlm
+9,2,1,1,1,-1,-1,run09.mov,dim lamp,cluttered,still,yolo
+10,2,1,-1,1,1,1,run10.mov,lights on,cluttered,slow pan,vlm
+11,2,1,-1,1,1,-1,run11.mov,lights on,cluttered,slow pan,yolo
+12,2,1,1,1,-1,1,run12.mov,dim lamp,cluttered,still,vlm
+13,2,1,-1,1,-1,-1,run13.mov,lights on,cluttered,still,yolo
+14,2,1,1,1,1,-1,run14.mov,dim lamp,cluttered,slow pan,yolo
+15,2,1,1,1,1,1,run15.mov,dim lamp,cluttered,slow pan,vlm
+16,2,1,-1,1,-1,1,run16.mov,lights on,cluttered,still,vlm
+17,3,2,-1,1,1,-1,run17.mov,lights on,cluttered,slow pan,yolo
+18,3,2,1,1,-1,1,run18.mov,dim lamp,cluttered,still,vlm
+19,3,2,1,1,-1,-1,run19.mov,dim lamp,cluttered,still,yolo
+20,3,2,1,1,1,1,run20.mov,dim lamp,cluttered,slow pan,vlm
+21,3,2,-1,1,-1,-1,run21.mov,lights on,cluttered,still,yolo
+22,3,2,1,1,1,-1,run22.mov,dim lamp,cluttered,slow pan,yolo
+23,3,2,-1,1,-1,1,run23.mov,lights on,cluttered,still,vlm
+24,3,2,-1,1,1,1,run24.mov,lights on,cluttered,slow pan,vlm
+25,4,2,-1,-1,1,-1,run25.mov,lights on,targets only,slow pan,yolo
+26,4,2,1,-1,1,-1,run26.mov,dim lamp,targets only,slow pan,yolo
+27,4,2,-1,-1,-1,1,run27.mov,lights on,targets only,still,vlm
+28,4,2,1,-1,1,1,run28.mov,dim lamp,targets only,slow pan,vlm
+29,4,2,1,-1,-1,1,run29.mov,dim lamp,targets only,still,vlm
+30,4,2,-1,-1,1,1,run30.mov,lights on,targets only,slow pan,vlm
+31,4,2,-1,-1,-1,-1,run31.mov,lights on,targets only,still,yolo
+32,4,2,1,-1,-1,-1,run32.mov,dim lamp,targets only,still,yolo

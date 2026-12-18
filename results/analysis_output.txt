@@ -1,0 +1,287 @@
+==== Treatment means (2 replicates each) ====
+    Lighting   Clutter Motion Recognizer mean_correct sd_correct mean_false
+1  Lights on     Clear  Still       YOLO         6.00  0.0000000       0.15
+2        Dim     Clear  Still       YOLO         6.00  0.0000000       0.00
+3  Lights on Cluttered  Still       YOLO         5.40  0.5050461       0.00
+4        Dim Cluttered  Still       YOLO         5.20  0.3996368       0.00
+5  Lights on     Clear    Pan       YOLO         6.00  0.0000000       0.00
+6        Dim     Clear    Pan       YOLO         5.95  0.1581139       0.05
+7  Lights on Cluttered    Pan       YOLO         5.90  0.2108185       0.10
+8        Dim Cluttered    Pan       YOLO         5.75  0.4523415       0.00
+9  Lights on     Clear  Still        VLM         5.90  0.2108185       0.10
+10       Dim     Clear  Still        VLM         6.00  0.0000000       0.00
+11 Lights on Cluttered  Still        VLM         5.40  0.5163978       0.75
+12       Dim Cluttered  Still        VLM         5.50  0.5163978       0.25
+13 Lights on     Clear    Pan        VLM         5.85  0.3689324       0.15
+14       Dim     Clear    Pan        VLM         5.85  0.2415229       0.15
+15 Lights on Cluttered    Pan        VLM         5.70  0.4690174       0.75
+16       Dim Cluttered    Pan        VLM         5.10  0.3162278       0.85
+   mean_latency_s
+1         0.28505
+2         0.15005
+3         0.34435
+4         0.23280
+5         0.21135
+6         0.16725
+7         0.29385
+8         0.18285
+9         3.96995
+10        4.16775
+11        6.42025
+12        6.76130
+13        4.77485
+14        4.40275
+15        6.91435
+16        6.50725
+
+
+====================  Targets found (of 6)  ====================
+
+Factorial effects with 95% confidence intervals:
+        effect  lower  upper
+A       -0.100 -0.182 -0.018
+B       -0.450 -0.532 -0.368
+C        0.088  0.005  0.170
+D       -0.112 -0.195 -0.030
+A:B     -0.112 -0.195 -0.030
+A:C     -0.100 -0.182 -0.018
+B:C      0.150  0.068  0.232
+A:D      0.000 -0.082  0.082
+B:D     -0.025 -0.107  0.057
+C:D     -0.162 -0.245 -0.080
+A:B:C   -0.062 -0.145  0.020
+A:B:D   -0.037 -0.120  0.045
+A:C:D   -0.100 -0.182 -0.018
+B:C:D   -0.125 -0.207 -0.043
+A:B:C:D -0.087 -0.170 -0.005
+
+ANOVA table:
+Analysis of Variance Table
+
+Response: mean_correct
+          Df  Sum Sq Mean Sq  F value    Pr(>F)    
+replicate  1 0.00125 0.00125   0.1049 0.7505045    
+A          1 0.08000 0.08000   6.7133 0.0204622 *  
+B          1 1.62000 1.62000 135.9441   6.4e-09 ***
+C          1 0.06125 0.06125   5.1399 0.0385958 *  
+D          1 0.10125 0.10125   8.4965 0.0106678 *  
+A:B        1 0.10125 0.10125   8.4965 0.0106678 *  
+A:C        1 0.08000 0.08000   6.7133 0.0204622 *  
+B:C        1 0.18000 0.18000  15.1049 0.0014609 ** 
+A:D        1 0.00000 0.00000   0.0000 1.0000000    
+B:D        1 0.00500 0.00500   0.4196 0.5269374    
+C:D        1 0.21125 0.21125  17.7273 0.0007569 ***
+A:B:C      1 0.03125 0.03125   2.6224 0.1261953    
+A:B:D      1 0.01125 0.01125   0.9441 0.3466452    
+A:C:D      1 0.08000 0.08000   6.7133 0.0204622 *  
+B:C:D      1 0.12500 0.12500  10.4895 0.0055088 ** 
+A:B:C:D    1 0.06125 0.06125   5.1399 0.0385958 *  
+Residuals 15 0.17875 0.01192                       
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1092  R-squared: 0.939 
+
+Tukey comparisons, recognizer by each condition:
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = f2, data = runs)
+
+$`Lighting:Recognizer`
+                                diff        lwr        upr     p adj
+Dim:YOLO-Lights on:YOLO      -0.1000 -0.2573127  0.0573127 0.2973325
+Lights on:VLM-Lights on:YOLO -0.1125 -0.2698127  0.0448127 0.2102963
+Dim:VLM-Lights on:YOLO       -0.2125 -0.3698127 -0.0551873 0.0070201
+Lights on:VLM-Dim:YOLO       -0.0125 -0.1698127  0.1448127 0.9955794
+Dim:VLM-Dim:YOLO             -0.1125 -0.2698127  0.0448127 0.2102963
+Dim:VLM-Lights on:VLM        -0.1000 -0.2573127  0.0573127 0.2973325
+
+$`Clutter:Recognizer`
+                                diff        lwr        upr     p adj
+Cluttered:YOLO-Clear:YOLO    -0.4250 -0.5823127 -0.2676873 0.0000065
+Clear:VLM-Clear:YOLO         -0.0875 -0.2448127  0.0698127 0.4062928
+Cluttered:VLM-Clear:YOLO     -0.5625 -0.7198127 -0.4051873 0.0000002
+Clear:VLM-Cluttered:YOLO      0.3375  0.1801873  0.4948127 0.0000929
+Cluttered:VLM-Cluttered:YOLO -0.1375 -0.2948127  0.0198127 0.0971875
+Cluttered:VLM-Clear:VLM      -0.4750 -0.6323127 -0.3176873 0.0000016
+
+$`Motion:Recognizer`
+                       diff        lwr        upr     p adj
+Pan:YOLO-Still:YOLO   0.250  0.0926873  0.4073127 0.0018272
+Still:VLM-Still:YOLO  0.050 -0.1073127  0.2073127 0.7967449
+Pan:VLM-Still:YOLO   -0.025 -0.1823127  0.1323127 0.9670052
+Still:VLM-Pan:YOLO   -0.200 -0.3573127 -0.0426873 0.0110198
+Pan:VLM-Pan:YOLO     -0.275 -0.4323127 -0.1176873 0.0007581
+Pan:VLM-Still:VLM    -0.075 -0.2323127  0.0823127 0.5333149
+
+
+
+====================  False objects per frame  ====================
+
+Factorial effects with 95% confidence intervals:
+        effect  lower upper
+A       -0.087 -0.219 0.044
+B        0.262  0.131 0.394
+C        0.100 -0.031 0.231
+D        0.337  0.206 0.469
+A:B     -0.038 -0.169 0.094
+A:C      0.100 -0.031 0.231
+B:C      0.075 -0.056 0.206
+A:D     -0.038 -0.169 0.094
+B:D      0.287  0.156 0.419
+C:D      0.100 -0.031 0.231
+A:B:C    0.025 -0.106 0.156
+A:B:D   -0.038 -0.169 0.094
+A:C:D    0.075 -0.056 0.206
+B:C:D    0.025 -0.106 0.156
+A:B:C:D  0.100 -0.031 0.231
+
+ANOVA table:
+Analysis of Variance Table
+
+Response: mean_false
+          Df  Sum Sq Mean Sq F value    Pr(>F)    
+replicate  1 0.04500 0.04500  1.4835 0.2420379    
+A          1 0.06125 0.06125  2.0192 0.1757727    
+B          1 0.55125 0.55125 18.1731 0.0006807 ***
+C          1 0.08000 0.08000  2.6374 0.1251996    
+D          1 0.91125 0.91125 30.0412 6.327e-05 ***
+A:B        1 0.01125 0.01125  0.3709 0.5516381    
+A:C        1 0.08000 0.08000  2.6374 0.1251996    
+B:C        1 0.04500 0.04500  1.4835 0.2420379    
+A:D        1 0.01125 0.01125  0.3709 0.5516381    
+B:D        1 0.66125 0.66125 21.7995 0.0003027 ***
+C:D        1 0.08000 0.08000  2.6374 0.1251996    
+A:B:C      1 0.00500 0.00500  0.1648 0.6904761    
+A:B:D      1 0.01125 0.01125  0.3709 0.5516381    
+A:C:D      1 0.04500 0.04500  1.4835 0.2420379    
+B:C:D      1 0.00500 0.00500  0.1648 0.6904761    
+A:B:C:D    1 0.08000 0.08000  2.6374 0.1251996    
+Residuals 15 0.45500 0.03033                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1742  R-squared: 0.855 
+
+Tukey comparisons, recognizer by each condition:
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = f2, data = runs)
+
+$`Lighting:Recognizer`
+                               diff           lwr       upr     p adj
+Dim:YOLO-Lights on:YOLO      -0.050 -0.3009842394 0.2009842 0.9382805
+Lights on:VLM-Lights on:YOLO  0.375  0.1240157606 0.6259842 0.0031174
+Dim:VLM-Lights on:YOLO        0.250 -0.0009842394 0.5009842 0.0510714
+Lights on:VLM-Dim:YOLO        0.425  0.1740157606 0.6759842 0.0010244
+Dim:VLM-Dim:YOLO              0.300  0.0490157606 0.5509842 0.0169409
+Dim:VLM-Lights on:VLM        -0.125 -0.3759842394 0.1259842 0.4979657
+
+$`Clutter:Recognizer`
+                               diff        lwr       upr     p adj
+Cluttered:YOLO-Clear:YOLO    -0.025 -0.2759842 0.2259842 0.9914073
+Clear:VLM-Clear:YOLO          0.050 -0.2009842 0.3009842 0.9382805
+Cluttered:VLM-Clear:YOLO      0.600  0.3490158 0.8509842 0.0000276
+Clear:VLM-Cluttered:YOLO      0.075 -0.1759842 0.3259842 0.8243958
+Cluttered:VLM-Cluttered:YOLO  0.625  0.3740158 0.8759842 0.0000172
+Cluttered:VLM-Clear:VLM       0.550  0.2990158 0.8009842 0.0000736
+
+$`Motion:Recognizer`
+                              diff         lwr       upr     p adj
+Pan:YOLO-Still:YOLO  -1.804112e-16 -0.25098424 0.2509842 1.0000000
+Still:VLM-Still:YOLO  2.375000e-01 -0.01348424 0.4884842 0.0666802
+Pan:VLM-Still:YOLO    4.375000e-01  0.18651576 0.6884842 0.0007790
+Still:VLM-Pan:YOLO    2.375000e-01 -0.01348424 0.4884842 0.0666802
+Pan:VLM-Pan:YOLO      4.375000e-01  0.18651576 0.6884842 0.0007790
+Pan:VLM-Still:VLM     2.000000e-01 -0.05098424 0.4509842 0.1430106
+
+
+
+====================  Frame-to-frame SD of targets found  ====================
+
+Factorial effects with 95% confidence intervals:
+        effect  lower  upper
+A       -0.025 -0.139  0.089
+B        0.301  0.187  0.415
+C        0.009 -0.105  0.123
+D        0.114  0.000  0.228
+A:B      0.020 -0.094  0.135
+A:C      0.054 -0.060  0.169
+B:C     -0.131 -0.245 -0.017
+A:D     -0.098 -0.212  0.016
+B:D     -0.052 -0.166  0.062
+C:D      0.029 -0.085  0.144
+A:B:C   -0.006 -0.120  0.108
+A:B:D    0.026 -0.088  0.140
+A:C:D   -0.072 -0.186  0.042
+B:C:D   -0.031 -0.145  0.083
+A:B:C:D -0.053 -0.167  0.061
+
+ANOVA table:
+Analysis of Variance Table
+
+Response: sd_correct
+          Df  Sum Sq Mean Sq F value    Pr(>F)    
+replicate  1 0.02750 0.02750  1.1998   0.29063    
+A          1 0.00484 0.00484  0.2112   0.65240    
+B          1 0.72390 0.72390 31.5875 4.878e-05 ***
+C          1 0.00059 0.00059  0.0257   0.87471    
+D          1 0.10428 0.10428  4.5502   0.04984 *  
+A:B        1 0.00334 0.00334  0.1457   0.70803    
+A:C        1 0.02373 0.02373  1.0353   0.32506    
+B:C        1 0.13698 0.13698  5.9771   0.02732 *  
+A:D        1 0.07708 0.07708  3.3632   0.08658 .  
+B:D        1 0.02132 0.02132  0.9302   0.35011    
+C:D        1 0.00693 0.00693  0.3025   0.59042    
+A:B:C      1 0.00028 0.00028  0.0122   0.91336    
+A:B:D      1 0.00538 0.00538  0.2347   0.63505    
+A:C:D      1 0.04125 0.04125  1.7998   0.19970    
+B:C:D      1 0.00766 0.00766  0.3343   0.57174    
+A:B:C:D    1 0.02258 0.02258  0.9853   0.33664    
+Residuals 15 0.34376 0.02292                      
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1514  R-squared: 0.7784 
+
+Tukey comparisons, recognizer by each condition:
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = f2, data = runs)
+
+$`Lighting:Recognizer`
+                                    diff          lwr        upr     p adj
+Dim:YOLO-Lights on:YOLO       0.07355689 -0.144599842 0.29171363 0.7671699
+Lights on:VLM-Lights on:YOLO  0.21232537 -0.005831363 0.43048211 0.0577412
+Dim:VLM-Lights on:YOLO        0.08957097 -0.128585761 0.30772771 0.6460022
+Lights on:VLM-Dim:YOLO        0.13876848 -0.079388256 0.35692521 0.2968153
+Dim:VLM-Dim:YOLO              0.01601408 -0.202142654 0.23417082 0.9965027
+Dim:VLM-Lights on:VLM        -0.12275440 -0.340911133 0.09540234 0.3966542
+
+$`Clutter:Recognizer`
+                                    diff         lwr        upr     p adj
+Cluttered:YOLO-Clear:YOLO     0.35243225  0.13427551 0.57058898 0.0015776
+Clear:VLM-Clear:YOLO          0.16578999 -0.05236674 0.38394673 0.1707747
+Cluttered:VLM-Clear:YOLO      0.41498171  0.19682498 0.63313845 0.0003296
+Clear:VLM-Cluttered:YOLO     -0.18664226 -0.40479899 0.03151448 0.1068025
+Cluttered:VLM-Cluttered:YOLO  0.06254946 -0.15560727 0.28070620 0.8411558
+Cluttered:VLM-Clear:VLM       0.24919172  0.03103498 0.46734845 0.0228197
+
+$`Motion:Recognizer`
+                            diff         lwr       upr     p adj
+Pan:YOLO-Still:YOLO  -0.02085227 -0.23900900 0.1973045 0.9923852
+Still:VLM-Still:YOLO  0.08473279 -0.13342395 0.3028895 0.6836111
+Pan:VLM-Still:YOLO    0.12275440 -0.09540234 0.3409111 0.3966542
+Still:VLM-Pan:YOLO    0.10558505 -0.11257168 0.3237418 0.5212238
+Pan:VLM-Pan:YOLO      0.14360666 -0.07455007 0.3617634 0.2703103
+Pan:VLM-Still:VLM     0.03802161 -0.18013513 0.2561783 0.9572748
+
+
+
+==== Latency (seconds per frame) by recognizer ====
+  Recognizer mean_latency_s.mean mean_latency_s.sd
+1       YOLO               0.233             0.090
+2        VLM               5.490             1.372

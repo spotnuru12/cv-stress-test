@@ -1,0 +1,33 @@
+run,session,replicate,A,B,C,D,file,lighting,clutter,motion,recognizer,mean_correct,sd_correct,mean_false,mean_latency_s
+1,1,1,-1,-1,1,1,run01.mov,lights on,targets only,slow pan,vlm,5.9,0.31622776601683794,0.1,4.1519
+2,1,1,1,-1,-1,-1,run02.mov,dim lamp,targets only,still,yolo,6.0,0.0,0.0,0.1454
+3,1,1,-1,-1,1,-1,run03.mov,lights on,targets only,slow pan,yolo,6.0,0.0,0.0,0.1431
+4,1,1,-1,-1,-1,-1,run04.mov,lights on,targets only,still,yolo,6.0,0.0,0.3,0.1427
+5,1,1,-1,-1,-1,1,run05.mov,lights on,targets only,still,vlm,5.8,0.4216370213557839,0.2,3.2773
+6,1,1,1,-1,-1,1,run06.mov,dim lamp,targets only,still,vlm,6.0,0.0,0.0,3.4042
+7,1,1,1,-1,1,-1,run07.mov,dim lamp,targets only,slow pan,yolo,5.9,0.31622776601683794,0.1,0.1868
+8,1,1,1,-1,1,1,run08.mov,dim lamp,targets only,slow pan,vlm,6.0,0.0,0.0,4.494
+9,2,1,1,1,-1,-1,run09.mov,dim lamp,cluttered,still,yolo,5.3,0.48304589153964794,0.0,0.2314
+10,2,1,-1,1,1,1,run10.mov,lights on,cluttered,slow pan,vlm,5.6,0.5163977794943222,0.9,7.7189
+11,2,1,-1,1,1,-1,run11.mov,lights on,cluttered,slow pan,yolo,5.8,0.4216370213557839,0.1,0.3285
+12,2,1,1,1,-1,1,run12.mov,dim lamp,cluttered,still,vlm,5.6,0.5163977794943222,0.4,7.5881
+13,2,1,-1,1,-1,-1,run13.mov,lights on,cluttered,still,yolo,5.5,0.5270462766947299,0.0,0.3199
+14,2,1,1,1,1,-1,run14.mov,dim lamp,cluttered,slow pan,yolo,5.7,0.48304589153964794,0.0,0.2097
+15,2,1,1,1,1,1,run15.mov,dim lamp,cluttered,slow pan,vlm,5.1,0.31622776601683794,1.2,6.6752
+16,2,1,-1,1,-1,1,run16.mov,lights on,cluttered,still,vlm,5.4,0.5163977794943222,0.6,6.3926
+17,3,2,-1,1,1,-1,run17.mov,lights on,cluttered,slow pan,yolo,6.0,0.0,0.1,0.2592
+18,3,2,1,1,-1,1,run18.mov,dim lamp,cluttered,still,vlm,5.4,0.5163977794943222,0.1,5.9345
+19,3,2,1,1,-1,-1,run19.mov,dim lamp,cluttered,still,yolo,5.1,0.31622776601683794,0.0,0.23420000000000002
+20,3,2,1,1,1,1,run20.mov,dim lamp,cluttered,slow pan,vlm,5.1,0.31622776601683794,0.5,6.3393
+21,3,2,-1,1,-1,-1,run21.mov,lights on,cluttered,still,yolo,5.3,0.48304589153964794,0.0,0.3688
+22,3,2,1,1,1,-1,run22.mov,dim lamp,cluttered,slow pan,yolo,5.8,0.4216370213557839,0.0,0.156
+23,3,2,-1,1,-1,1,run23.mov,lights on,cluttered,still,vlm,5.4,0.5163977794943222,0.9,6.4479
+24,3,2,-1,1,1,1,run24.mov,lights on,cluttered,slow pan,vlm,5.8,0.4216370213557839,0.6,6.1098
+25,4,2,-1,-1,1,-1,run25.mov,lights on,targets only,slow pan,yolo,6.0,0.0,0.0,0.2796
+26,4,2,1,-1,1,-1,run26.mov,dim lamp,targets only,slow pan,yolo,6.0,0.0,0.0,0.1477
+27,4,2,-1,-1,-1,1,run27.mov,lights on,targets only,still,vlm,6.0,0.0,0.0,4.6626
+28,4,2,1,-1,1,1,run28.mov,dim lamp,targets only,slow pan,vlm,5.7,0.48304589153964794,0.3,4.3115
+29,4,2,1,-1,-1,1,run29.mov,dim lamp,targets only,still,vlm,6.0,0.0,0.0,4.9313
+30,4,2,-1,-1,1,1,run30.mov,lights on,targets only,slow pan,vlm,5.8,0.4216370213557839,0.2,5.3978
+31,4,2,-1,-1,-1,-1,run31.mov,lights on,targets only,still,yolo,6.0,0.0,0.0,0.4274
+32,4,2,1,-1,-1,-1,run32.mov,dim lamp,targets only,still,yolo,6.0,0.0,0.0,0.1547
